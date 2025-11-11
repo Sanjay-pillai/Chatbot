@@ -1,0 +1,91 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(#f4f0ff, #dacdff);
+}
+#chatbot-container {
+  width: 420px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 128px 0 #000000, 0 32px 64px -48px rgba(0, 0, 0, 0.5);
+}
+#chatbot-container .chatbot-header-wrapper {
+  color: #fff;
+  display: flex;
+  flex-direction: row;
+  padding: 16px;
+  gap: 8px;
+  font-size: 20px;
+  background-color: #a853a8;
+}
+#chatbot-container .chatbot-body-wrapper {
+  padding: 16px;
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 10px;
+  overflow: auto;
+  scrollbar-color: #ddd3f9 transparent;
+  scrollbar-width: thin;
+}
+#chatbot-container .chatbot-body-wrapper .chat-bot-message {
+  display: flex;
+  gap: 5px;
+}
+#chatbot-container .chatbot-body-wrapper .chat-bot-message .chatbot-icon {
+  font-size: x-large;
+  align-content: end;
+}
+#chatbot-container .chatbot-body-wrapper .chat-bot-message .message-text {
+  background-color: #ef9bef3b;
+  color: #333;
+  padding: 10px;
+  max-width: 270px;
+  border-radius: 10px 10px 10px 0;
+}
+#chatbot-container .chatbot-body-wrapper .chat-user-message {
+  background-color: #a853a8;
+  color: #fff;
+  padding: 10px;
+  align-self: flex-end;
+  max-width: 280px;
+  border-radius: 10px 10px 0 10px;
+}
+#chatbot-container .chatbot-footer-wrapper {
+  padding: 0 10px 10px;
+}
+#chatbot-container .chatbot-footer-wrapper form {
+  position: relative;
+}
+#chatbot-container .chatbot-footer-wrapper .user-input-field {
+  padding: 10px;
+  border-radius: 22px;
+  width: 100%;
+  border: none;
+  outline: 1px solid;
+}
+#chatbot-container .chatbot-footer-wrapper .submit-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: #a853a8ed;
+  border: none;
+  border-radius: 50%;
+  padding: 6px;
+  color: #fff;
+  cursor: pointer;
+  height: 25px;
+  width: 25px;
+}
